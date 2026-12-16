@@ -20,7 +20,6 @@ function App() {
           user: null,
         });
       }
-      // unsubscribe on unmount
     });
   }, []);
 

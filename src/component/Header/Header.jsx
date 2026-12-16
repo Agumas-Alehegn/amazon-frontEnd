@@ -69,10 +69,7 @@ function Header() {
         </div>
         <div className={classes.header_container_right}>
           <Link to="" className={classes.language_wrap}>
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg/383px-Flag_of_the_United_States_%28DoS_ECA_Color_Standard%29.svg.png"
-              alt=""
-            />
+            <img src="/assets/images/USAflag.png" alt="" />
             <span className={classes.language}>
               EN
               <sub>
