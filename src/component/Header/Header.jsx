@@ -4,6 +4,7 @@ import { CiLocationOn } from "react-icons/ci";
 import { FaSearch } from "react-icons/fa";
 import { FaCaretDown } from "react-icons/fa";
 import cartIcon from "../../assets/images/cart-icon.png";
+import USAflag from "../../assets/images/USAflag.png";
 import LowerHeader from "./LowerHeader";
 import { Link } from "react-router-dom";
 import { DataContext } from "../DataProvider/DataProvider";
@@ -11,7 +12,7 @@ import { auth } from "../Utility/firebase";
 
 function Header() {
   const [{ user, cart }, dispatch] = useContext(DataContext);
-  // console.log(cart.length);
+
   const totalQuantity = cart?.reduce((quantity, item) => {
     return item.quantity + quantity;
   }, 0);
@@ -69,7 +70,7 @@ function Header() {
         </div>
         <div className={classes.header_container_right}>
           <Link to="" className={classes.language_wrap}>
-            <img src="/assets/images/USAflag.png" alt="" />
+            <img src={USAflag} alt="USA Flag" />
             <span className={classes.language}>
               EN
               <sub>
